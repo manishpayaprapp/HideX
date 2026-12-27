@@ -1,0 +1,7 @@
+{
+  "name": "HideX",
+  "description": "Zero-knowledge client-side steganography studio for hiding encrypted files and messages inside PNG images using AES-256-GCM, PBKDF2-SHA256 (600,000 iterations), DEFLATE compression, and password-keyed Feistel LSB embedding.",
+  "author": "Manish S P",
+  "version": "2.0.0",
+  "requestFramePermissions": []
+}
